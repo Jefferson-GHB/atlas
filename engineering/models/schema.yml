@@ -1,0 +1,29 @@
+version: 2
+models:
+  - name: stg_internet
+    description: Normalized WDI country-year observations, including missing values.
+    columns:
+      - name: country_code
+        data_tests: [not_null]
+      - name: observation_year
+        data_tests: [not_null]
+  - name: dim_country
+    columns:
+      - name: country_code
+        data_tests: [unique, not_null]
+  - name: fct_internet
+    description: One observation slot per country and year.
+    columns:
+      - name: observation_id
+        data_tests: [unique, not_null]
+      - name: country_code
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_country')
+                field: country_code
+  - name: mart_coverage
+    columns:
+      - name: observation_year
+        data_tests: [unique, not_null]

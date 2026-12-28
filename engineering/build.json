@@ -1,0 +1,298 @@
+{
+  "built_utc": "2026-12-28T17:45:58.948354+00:00",
+  "source_sha256": "7e89d0dc0f9750bbb055a1f393d4d83a87f0c65dbda17354637b1b833ab1a2fb",
+  "dbt_version": "1.12.7",
+  "duckdb_version": "2.0.1",
+  "rows": 208,
+  "observed": 200,
+  "tests": [
+    {
+      "name": "test.atlas_engineering.not_null_stg_internet_country_code.3809f85c20",
+      "status": "pass"
+    },
+    {
+      "name": "test.atlas_engineering.not_null_stg_internet_observation_year.23dd3c1b88",
+      "status": "pass"
+    },
+    {
+      "name": "test.atlas_engineering.not_null_dim_country_country_code.4eebc314d4",
+      "status": "pass"
+    },
+    {
+      "name": "test.atlas_engineering.unique_dim_country_country_code.b4003b73de",
+      "status": "pass"
+    },
+    {
+      "name": "test.atlas_engineering.not_null_fct_internet_country_code.c78d1bee36",
+      "status": "pass"
+    },
+    {
+      "name": "test.atlas_engineering.not_null_fct_internet_observation_id.02309280e5",
+      "status": "pass"
+    },
+    {
+      "name": "test.atlas_engineering.relationships_fct_internet_country_code__country_code__ref_dim_country_.3d905cfc89",
+      "status": "pass"
+    },
+    {
+      "name": "test.atlas_engineering.null_preservation",
+      "status": "pass"
+    },
+    {
+      "name": "test.atlas_engineering.source_reconciliation",
+      "status": "pass"
+    },
+    {
+      "name": "test.atlas_engineering.unique_fct_internet_observation_id.c4dd81572b",
+      "status": "pass"
+    },
+    {
+      "name": "test.atlas_engineering.valid_range",
+      "status": "pass"
+    },
+    {
+      "name": "test.atlas_engineering.reconcile_coverage",
+      "status": "pass"
+    },
+    {
+      "name": "test.atlas_engineering.not_null_mart_coverage_observation_year.1d78026131",
+      "status": "pass"
+    },
+    {
+      "name": "test.atlas_engineering.unique_mart_coverage_observation_year.f9686ed888",
+      "status": "pass"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "model.atlas_engineering.mart_coverage",
+      "name": "mart_coverage",
+      "type": "model",
+      "depends_on": [
+        "model.atlas_engineering.fct_internet"
+      ]
+    },
+    {
+      "id": "model.atlas_engineering.fct_internet",
+      "name": "fct_internet",
+      "type": "model",
+      "depends_on": [
+        "model.atlas_engineering.stg_internet"
+      ]
+    },
+    {
+      "id": "model.atlas_engineering.dim_country",
+      "name": "dim_country",
+      "type": "model",
+      "depends_on": [
+        "model.atlas_engineering.stg_internet"
+      ]
+    },
+    {
+      "id": "model.atlas_engineering.mart_country_year",
+      "name": "mart_country_year",
+      "type": "model",
+      "depends_on": [
+        "model.atlas_engineering.fct_internet"
+      ]
+    },
+    {
+      "id": "model.atlas_engineering.stg_internet",
+      "name": "stg_internet",
+      "type": "model",
+      "depends_on": [
+        "seed.atlas_engineering.observations"
+      ]
+    },
+    {
+      "id": "seed.atlas_engineering.observations",
+      "name": "observations",
+      "type": "seed",
+      "depends_on": []
+    }
+  ],
+  "coverage": [
+    {
+      "year": 2000,
+      "expected": 8,
+      "observed": 8,
+      "missing": 0,
+      "mean": 5.517144695127894
+    },
+    {
+      "year": 2001,
+      "expected": 8,
+      "observed": 8,
+      "missing": 0,
+      "mean": 7.888776751012947
+    },
+    {
+      "year": 2002,
+      "expected": 8,
+      "observed": 8,
+      "missing": 0,
+      "mean": 11.469268335420901
+    },
+    {
+      "year": 2003,
+      "expected": 8,
+      "observed": 8,
+      "missing": 0,
+      "mean": 13.409728551325582
+    },
+    {
+      "year": 2004,
+      "expected": 8,
+      "observed": 8,
+      "missing": 0,
+      "mean": 15.779213268661767
+    },
+    {
+      "year": 2005,
+      "expected": 8,
+      "observed": 8,
+      "missing": 0,
+      "mean": 17.912524307236502
+    },
+    {
+      "year": 2006,
+      "expected": 8,
+      "observed": 8,
+      "missing": 0,
+      "mean": 21.43312865784494
+    },
+    {
+      "year": 2007,
+      "expected": 8,
+      "observed": 8,
+      "missing": 0,
+      "mean": 24.967079180047733
+    },
+    {
+      "year": 2008,
+      "expected": 8,
+      "observed": 8,
+      "missing": 0,
+      "mean": 28.526577839998836
+    },
+    {
+      "year": 2009,
+      "expected": 8,
+      "observed": 8,
+      "missing": 0,
+      "mean": 32.68125
+    },
+    {
+      "year": 2010,
+      "expected": 8,
+      "observed": 8,
+      "missing": 0,
+      "mean": 37.3125
+    },
+    {
+      "year": 2011,
+      "expected": 8,
+      "observed": 8,
+      "missing": 0,
+      "mean": 41.63197785123152
+    },
+    {
+      "year": 2012,
+      "expected": 8,
+      "observed": 8,
+      "missing": 0,
+      "mean": 46.121893116818946
+    },
+    {
+      "year": 2013,
+      "expected": 8,
+      "observed": 8,
+      "missing": 0,
+      "mean": 48.69239043387499
+    },
+    {
+      "year": 2014,
+      "expected": 8,
+      "observed": 8,
+      "missing": 0,
+      "mean": 52.0187348658759
+    },
+    {
+      "year": 2015,
+      "expected": 8,
+      "observed": 8,
+      "missing": 0,
+      "mean": 58.23657601699021
+    },
+    {
+      "year": 2016,
+      "expected": 8,
+      "observed": 8,
+      "missing": 0,
+      "mean": 62.310270136605666
+    },
+    {
+      "year": 2017,
+      "expected": 8,
+      "observed": 8,
+      "missing": 0,
+      "mean": 64.65217791187142
+    },
+    {
+      "year": 2018,
+      "expected": 8,
+      "observed": 8,
+      "missing": 0,
+      "mean": 67.48178629629015
+    },
+    {
+      "year": 2019,
+      "expected": 8,
+      "observed": 8,
+      "missing": 0,
+      "mean": 71.73363787412646
+    },
+    {
+      "year": 2020,
+      "expected": 8,
+      "observed": 8,
+      "missing": 0,
+      "mean": 76.51048386749999
+    },
+    {
+      "year": 2021,
+      "expected": 8,
+      "observed": 8,
+      "missing": 0,
+      "mean": 78.71249057000001
+    },
+    {
+      "year": 2022,
+      "expected": 8,
+      "observed": 8,
+      "missing": 0,
+      "mean": 79.955117675
+    },
+    {
+      "year": 2023,
+      "expected": 8,
+      "observed": 8,
+      "missing": 0,
+      "mean": 82.9914194525
+    },
+    {
+      "year": 2024,
+      "expected": 8,
+      "observed": 8,
+      "missing": 0,
+      "mean": 84.81107826625
+    },
+    {
+      "year": 2025,
+      "expected": 8,
+      "observed": 0,
+      "missing": 8,
+      "mean": null
+    }
+  ]
+}

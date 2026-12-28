@@ -1,0 +1,20 @@
+name: atlas_engineering
+version: '1.0.0'
+config-version: 2
+profile: atlas_engineering
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+clean-targets: ["target", "dbt_packages"]
+models:
+  atlas_engineering:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
+seeds:
+  atlas_engineering:
+    +column_types:
+      country: varchar
+      year: integer
+      value: double

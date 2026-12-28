@@ -1,0 +1,1516 @@
+{
+  "source": "https://api.worldbank.org/v2/country/COL;BRA;MEX;CHL;PER;ECU;ARG;CRI/indicator/IT.NET.USER.ZS?format=json&date=2000:2025&per_page=1000",
+  "indicator": "IT.NET.USER.ZS",
+  "source_updated": "2026-11-11",
+  "retrieved_utc": "2026-12-01T03:59:01.486476+00:00",
+  "sha256": "7e89d0dc0f9750bbb055a1f393d4d83a87f0c65dbda17354637b1b833ab1a2fb",
+  "countries": {
+    "COL": "Colombia",
+    "BRA": "Brasil",
+    "MEX": "México",
+    "CHL": "Chile",
+    "PER": "Perú",
+    "ECU": "Ecuador",
+    "ARG": "Argentina",
+    "CRI": "Costa Rica"
+  },
+  "rows": [
+    {
+      "country": "ARG",
+      "year": 2000,
+      "value": 7.0386830862178
+    },
+    {
+      "country": "ARG",
+      "year": 2001,
+      "value": 9.78080728532407
+    },
+    {
+      "country": "ARG",
+      "year": 2002,
+      "value": 10.8821243775325
+    },
+    {
+      "country": "ARG",
+      "year": 2003,
+      "value": 11.9136965509954
+    },
+    {
+      "country": "ARG",
+      "year": 2004,
+      "value": 16.0366841054923
+    },
+    {
+      "country": "ARG",
+      "year": 2005,
+      "value": 17.7205833696065
+    },
+    {
+      "country": "ARG",
+      "year": 2006,
+      "value": 20.9272021035896
+    },
+    {
+      "country": "ARG",
+      "year": 2007,
+      "value": 25.9466329403819
+    },
+    {
+      "country": "ARG",
+      "year": 2008,
+      "value": 28.1126234799907
+    },
+    {
+      "country": "ARG",
+      "year": 2009,
+      "value": 34
+    },
+    {
+      "country": "ARG",
+      "year": 2010,
+      "value": 45
+    },
+    {
+      "country": "ARG",
+      "year": 2011,
+      "value": 51
+    },
+    {
+      "country": "ARG",
+      "year": 2012,
+      "value": 55.79999924
+    },
+    {
+      "country": "ARG",
+      "year": 2013,
+      "value": 59.90000153
+    },
+    {
+      "country": "ARG",
+      "year": 2014,
+      "value": 64.69999695
+    },
+    {
+      "country": "ARG",
+      "year": 2015,
+      "value": 68.0430641088122
+    },
+    {
+      "country": "ARG",
+      "year": 2016,
+      "value": 70.9689808206024
+    },
+    {
+      "country": "ARG",
+      "year": 2017,
+      "value": 74.2949068657957
+    },
+    {
+      "country": "ARG",
+      "year": 2018,
+      "value": 77.7
+    },
+    {
+      "country": "ARG",
+      "year": 2019,
+      "value": 79.9469520347551
+    },
+    {
+      "country": "ARG",
+      "year": 2020,
+      "value": 85.51438646
+    },
+    {
+      "country": "ARG",
+      "year": 2021,
+      "value": 87.15070683
+    },
+    {
+      "country": "ARG",
+      "year": 2022,
+      "value": 88.37535691
+    },
+    {
+      "country": "ARG",
+      "year": 2023,
+      "value": 89.22897166
+    },
+    {
+      "country": "ARG",
+      "year": 2024,
+      "value": 89.66715228
+    },
+    {
+      "country": "ARG",
+      "year": 2025,
+      "value": null
+    },
+    {
+      "country": "BRA",
+      "year": 2000,
+      "value": 2.87068515854108
+    },
+    {
+      "country": "BRA",
+      "year": 2001,
+      "value": 4.52849486902851
+    },
+    {
+      "country": "BRA",
+      "year": 2002,
+      "value": 9.14942508560748
+    },
+    {
+      "country": "BRA",
+      "year": 2003,
+      "value": 13.2075861035303
+    },
+    {
+      "country": "BRA",
+      "year": 2004,
+      "value": 19.073672274442
+    },
+    {
+      "country": "BRA",
+      "year": 2005,
+      "value": 21.022747248827
+    },
+    {
+      "country": "BRA",
+      "year": 2006,
+      "value": 28.17840004
+    },
+    {
+      "country": "BRA",
+      "year": 2007,
+      "value": 30.87999916
+    },
+    {
+      "country": "BRA",
+      "year": 2008,
+      "value": 33.83
+    },
+    {
+      "country": "BRA",
+      "year": 2009,
+      "value": 39.22
+    },
+    {
+      "country": "BRA",
+      "year": 2010,
+      "value": 40.65
+    },
+    {
+      "country": "BRA",
+      "year": 2011,
+      "value": 45.69
+    },
+    {
+      "country": "BRA",
+      "year": 2012,
+      "value": 48.56
+    },
+    {
+      "country": "BRA",
+      "year": 2013,
+      "value": 51.04
+    },
+    {
+      "country": "BRA",
+      "year": 2014,
+      "value": 54.5510018796392
+    },
+    {
+      "country": "BRA",
+      "year": 2015,
+      "value": 58.3279517340924
+    },
+    {
+      "country": "BRA",
+      "year": 2016,
+      "value": 60.8725400681261
+    },
+    {
+      "country": "BRA",
+      "year": 2017,
+      "value": 67.4712845236305
+    },
+    {
+      "country": "BRA",
+      "year": 2018,
+      "value": 70.4342825404361
+    },
+    {
+      "country": "BRA",
+      "year": 2019,
+      "value": 73.9124399133589
+    },
+    {
+      "country": "BRA",
+      "year": 2020,
+      "value": 81.34269353
+    },
+    {
+      "country": "BRA",
+      "year": 2021,
+      "value": 80.68989314
+    },
+    {
+      "country": "BRA",
+      "year": 2022,
+      "value": 80.52775094
+    },
+    {
+      "country": "BRA",
+      "year": 2023,
+      "value": 84.15060238
+    },
+    {
+      "country": "BRA",
+      "year": 2024,
+      "value": 84.46347227
+    },
+    {
+      "country": "BRA",
+      "year": 2025,
+      "value": null
+    },
+    {
+      "country": "CHL",
+      "year": 2000,
+      "value": 16.6
+    },
+    {
+      "country": "CHL",
+      "year": 2001,
+      "value": 19.1
+    },
+    {
+      "country": "CHL",
+      "year": 2002,
+      "value": 22.1
+    },
+    {
+      "country": "CHL",
+      "year": 2003,
+      "value": 25.4737788864723
+    },
+    {
+      "country": "CHL",
+      "year": 2004,
+      "value": 28.1779101232438
+    },
+    {
+      "country": "CHL",
+      "year": 2005,
+      "value": 31.1753006
+    },
+    {
+      "country": "CHL",
+      "year": 2006,
+      "value": 34.4977511736017
+    },
+    {
+      "country": "CHL",
+      "year": 2007,
+      "value": 35.90000153
+    },
+    {
+      "country": "CHL",
+      "year": 2008,
+      "value": 37.29999924
+    },
+    {
+      "country": "CHL",
+      "year": 2009,
+      "value": 41.56
+    },
+    {
+      "country": "CHL",
+      "year": 2010,
+      "value": 45
+    },
+    {
+      "country": "CHL",
+      "year": 2011,
+      "value": 52.2496072877744
+    },
+    {
+      "country": "CHL",
+      "year": 2012,
+      "value": 55.04999924
+    },
+    {
+      "country": "CHL",
+      "year": 2013,
+      "value": 58
+    },
+    {
+      "country": "CHL",
+      "year": 2014,
+      "value": 61.11000061
+    },
+    {
+      "country": "CHL",
+      "year": 2015,
+      "value": 76.6295919508796
+    },
+    {
+      "country": "CHL",
+      "year": 2016,
+      "value": 83.5585860244169
+    },
+    {
+      "country": "CHL",
+      "year": 2017,
+      "value": 82.3274869338464
+    },
+    {
+      "country": "CHL",
+      "year": 2018,
+      "value": 84.90000153
+    },
+    {
+      "country": "CHL",
+      "year": 2019,
+      "value": 85.01760101
+    },
+    {
+      "country": "CHL",
+      "year": 2020,
+      "value": 87.45929718
+    },
+    {
+      "country": "CHL",
+      "year": 2021,
+      "value": 90.23280334
+    },
+    {
+      "country": "CHL",
+      "year": 2022,
+      "value": 92.31819916
+    },
+    {
+      "country": "CHL",
+      "year": 2023,
+      "value": 94.45742345
+    },
+    {
+      "country": "CHL",
+      "year": 2024,
+      "value": 95.590243
+    },
+    {
+      "country": "CHL",
+      "year": 2025,
+      "value": null
+    },
+    {
+      "country": "COL",
+      "year": 2000,
+      "value": 2.207532992624
+    },
+    {
+      "country": "COL",
+      "year": 2001,
+      "value": 2.85419997133433
+    },
+    {
+      "country": "COL",
+      "year": 2002,
+      "value": 4.6
+    },
+    {
+      "country": "COL",
+      "year": 2003,
+      "value": 7.38892371052557
+    },
+    {
+      "country": "COL",
+      "year": 2004,
+      "value": 9.1186903029666
+    },
+    {
+      "country": "COL",
+      "year": 2005,
+      "value": 11.0072638904585
+    },
+    {
+      "country": "COL",
+      "year": 2006,
+      "value": 15.3416745365682
+    },
+    {
+      "country": "COL",
+      "year": 2007,
+      "value": 21.79999924
+    },
+    {
+      "country": "COL",
+      "year": 2008,
+      "value": 25.6
+    },
+    {
+      "country": "COL",
+      "year": 2009,
+      "value": 30
+    },
+    {
+      "country": "COL",
+      "year": 2010,
+      "value": 36.5
+    },
+    {
+      "country": "COL",
+      "year": 2011,
+      "value": 40.3509157546318
+    },
+    {
+      "country": "COL",
+      "year": 2012,
+      "value": 48.98
+    },
+    {
+      "country": "COL",
+      "year": 2013,
+      "value": 51.7
+    },
+    {
+      "country": "COL",
+      "year": 2014,
+      "value": 52.568136539247
+    },
+    {
+      "country": "COL",
+      "year": 2015,
+      "value": 55.9049725142924
+    },
+    {
+      "country": "COL",
+      "year": 2016,
+      "value": 58.1364935728703
+    },
+    {
+      "country": "COL",
+      "year": 2017,
+      "value": 62.2598803162841
+    },
+    {
+      "country": "COL",
+      "year": 2018,
+      "value": 64.1263768204459
+    },
+    {
+      "country": "COL",
+      "year": 2019,
+      "value": 65.0069007159493
+    },
+    {
+      "country": "COL",
+      "year": 2020,
+      "value": 69.79533474
+    },
+    {
+      "country": "COL",
+      "year": 2021,
+      "value": 73.02837449
+    },
+    {
+      "country": "COL",
+      "year": 2022,
+      "value": 72.79637855
+    },
+    {
+      "country": "COL",
+      "year": 2023,
+      "value": 77.33686322
+    },
+    {
+      "country": "COL",
+      "year": 2024,
+      "value": 79.34543299
+    },
+    {
+      "country": "COL",
+      "year": 2025,
+      "value": null
+    },
+    {
+      "country": "CRI",
+      "year": 2000,
+      "value": 5.80025302331829
+    },
+    {
+      "country": "CRI",
+      "year": 2001,
+      "value": 9.55948213497093
+    },
+    {
+      "country": "CRI",
+      "year": 2002,
+      "value": 19.8948511346293
+    },
+    {
+      "country": "CRI",
+      "year": 2003,
+      "value": 20.3336148143541
+    },
+    {
+      "country": "CRI",
+      "year": 2004,
+      "value": 20.7923067055542
+    },
+    {
+      "country": "CRI",
+      "year": 2005,
+      "value": 22.07
+    },
+    {
+      "country": "CRI",
+      "year": 2006,
+      "value": 25.10000038
+    },
+    {
+      "country": "CRI",
+      "year": 2007,
+      "value": 28.39999962
+    },
+    {
+      "country": "CRI",
+      "year": 2008,
+      "value": 32.29
+    },
+    {
+      "country": "CRI",
+      "year": 2009,
+      "value": 34.33
+    },
+    {
+      "country": "CRI",
+      "year": 2010,
+      "value": 36.5
+    },
+    {
+      "country": "CRI",
+      "year": 2011,
+      "value": 39.2121959961842
+    },
+    {
+      "country": "CRI",
+      "year": 2012,
+      "value": 47.5
+    },
+    {
+      "country": "CRI",
+      "year": 2013,
+      "value": 45.96
+    },
+    {
+      "country": "CRI",
+      "year": 2014,
+      "value": 53
+    },
+    {
+      "country": "CRI",
+      "year": 2015,
+      "value": 59.7629501371681
+    },
+    {
+      "country": "CRI",
+      "year": 2016,
+      "value": 65.8804491942718
+    },
+    {
+      "country": "CRI",
+      "year": 2017,
+      "value": 71.5816646195022
+    },
+    {
+      "country": "CRI",
+      "year": 2018,
+      "value": 73.4797284369906
+    },
+    {
+      "country": "CRI",
+      "year": 2019,
+      "value": 81.2025964435269
+    },
+    {
+      "country": "CRI",
+      "year": 2020,
+      "value": 80.53018608
+    },
+    {
+      "country": "CRI",
+      "year": 2021,
+      "value": 82.74901607
+    },
+    {
+      "country": "CRI",
+      "year": 2022,
+      "value": 82.59801121
+    },
+    {
+      "country": "CRI",
+      "year": 2023,
+      "value": 85.39514799
+    },
+    {
+      "country": "CRI",
+      "year": 2024,
+      "value": 87.17019653
+    },
+    {
+      "country": "CRI",
+      "year": 2025,
+      "value": null
+    },
+    {
+      "country": "ECU",
+      "year": 2000,
+      "value": 1.46218853556457
+    },
+    {
+      "country": "ECU",
+      "year": 2001,
+      "value": 2.67044367376705
+    },
+    {
+      "country": "ECU",
+      "year": 2002,
+      "value": 4.26079691519764
+    },
+    {
+      "country": "ECU",
+      "year": 2003,
+      "value": 4.46022834472698
+    },
+    {
+      "country": "ECU",
+      "year": 2004,
+      "value": 4.83444263759525
+    },
+    {
+      "country": "ECU",
+      "year": 2005,
+      "value": 5.994299889
+    },
+    {
+      "country": "ECU",
+      "year": 2006,
+      "value": 7.199999809
+    },
+    {
+      "country": "ECU",
+      "year": 2007,
+      "value": 10.80000019
+    },
+    {
+      "country": "ECU",
+      "year": 2008,
+      "value": 18.8
+    },
+    {
+      "country": "ECU",
+      "year": 2009,
+      "value": 24.6
+    },
+    {
+      "country": "ECU",
+      "year": 2010,
+      "value": 29.03
+    },
+    {
+      "country": "ECU",
+      "year": 2011,
+      "value": 31.3668083587433
+    },
+    {
+      "country": "ECU",
+      "year": 2012,
+      "value": 35.1351464545516
+    },
+    {
+      "country": "ECU",
+      "year": 2013,
+      "value": 40.279121941
+    },
+    {
+      "country": "ECU",
+      "year": 2014,
+      "value": 45.5903906666095
+    },
+    {
+      "country": "ECU",
+      "year": 2015,
+      "value": 48.9404337892669
+    },
+    {
+      "country": "ECU",
+      "year": 2016,
+      "value": 54.0629247288864
+    },
+    {
+      "country": "ECU",
+      "year": 2017,
+      "value": 55.79999924
+    },
+    {
+      "country": "ECU",
+      "year": 2018,
+      "value": 57.5
+    },
+    {
+      "country": "ECU",
+      "year": 2019,
+      "value": 59.2
+    },
+    {
+      "country": "ECU",
+      "year": 2020,
+      "value": 70.7
+    },
+    {
+      "country": "ECU",
+      "year": 2021,
+      "value": 69.1147995
+    },
+    {
+      "country": "ECU",
+      "year": 2022,
+      "value": 69.71811356
+    },
+    {
+      "country": "ECU",
+      "year": 2023,
+      "value": 72.6943146
+    },
+    {
+      "country": "ECU",
+      "year": 2024,
+      "value": 77.17273115
+    },
+    {
+      "country": "ECU",
+      "year": 2025,
+      "value": null
+    },
+    {
+      "country": "MEX",
+      "year": 2000,
+      "value": 5.08138415338066
+    },
+    {
+      "country": "MEX",
+      "year": 2001,
+      "value": 7.0380231165045
+    },
+    {
+      "country": "MEX",
+      "year": 2002,
+      "value": 11.9
+    },
+    {
+      "country": "MEX",
+      "year": 2003,
+      "value": 12.9
+    },
+    {
+      "country": "MEX",
+      "year": 2004,
+      "value": 14.1
+    },
+    {
+      "country": "MEX",
+      "year": 2005,
+      "value": 17.20999908
+    },
+    {
+      "country": "MEX",
+      "year": 2006,
+      "value": 19.52000046
+    },
+    {
+      "country": "MEX",
+      "year": 2007,
+      "value": 20.81
+    },
+    {
+      "country": "MEX",
+      "year": 2008,
+      "value": 21.71
+    },
+    {
+      "country": "MEX",
+      "year": 2009,
+      "value": 26.34
+    },
+    {
+      "country": "MEX",
+      "year": 2010,
+      "value": 31.05
+    },
+    {
+      "country": "MEX",
+      "year": 2011,
+      "value": 37.1762954125184
+    },
+    {
+      "country": "MEX",
+      "year": 2012,
+      "value": 39.75
+    },
+    {
+      "country": "MEX",
+      "year": 2013,
+      "value": 43.46
+    },
+    {
+      "country": "MEX",
+      "year": 2014,
+      "value": 44.3856962723411
+    },
+    {
+      "country": "MEX",
+      "year": 2015,
+      "value": 57.4310429923633
+    },
+    {
+      "country": "MEX",
+      "year": 2016,
+      "value": 59.5404459967255
+    },
+    {
+      "country": "MEX",
+      "year": 2017,
+      "value": 53.0317886110982
+    },
+    {
+      "country": "MEX",
+      "year": 2018,
+      "value": 56.6595667981289
+    },
+    {
+      "country": "MEX",
+      "year": 2019,
+      "value": 69.6321092705209
+    },
+    {
+      "country": "MEX",
+      "year": 2020,
+      "value": 71.49017499
+    },
+    {
+      "country": "MEX",
+      "year": 2021,
+      "value": 75.62650476
+    },
+    {
+      "country": "MEX",
+      "year": 2022,
+      "value": 78.63217894
+    },
+    {
+      "country": "MEX",
+      "year": 2023,
+      "value": 81.18318755
+    },
+    {
+      "country": "MEX",
+      "year": 2024,
+      "value": 83.12233799
+    },
+    {
+      "country": "MEX",
+      "year": 2025,
+      "value": null
+    },
+    {
+      "country": "PER",
+      "year": 2000,
+      "value": 3.07643061137675
+    },
+    {
+      "country": "PER",
+      "year": 2001,
+      "value": 7.57876295717419
+    },
+    {
+      "country": "PER",
+      "year": 2002,
+      "value": 8.96694917040028
+    },
+    {
+      "country": "PER",
+      "year": 2003,
+      "value": 11.6
+    },
+    {
+      "country": "PER",
+      "year": 2004,
+      "value": 14.1
+    },
+    {
+      "country": "PER",
+      "year": 2005,
+      "value": 17.10000038
+    },
+    {
+      "country": "PER",
+      "year": 2006,
+      "value": 20.70000076
+    },
+    {
+      "country": "PER",
+      "year": 2007,
+      "value": 25.20000076
+    },
+    {
+      "country": "PER",
+      "year": 2008,
+      "value": 30.57
+    },
+    {
+      "country": "PER",
+      "year": 2009,
+      "value": 31.4
+    },
+    {
+      "country": "PER",
+      "year": 2010,
+      "value": 34.77
+    },
+    {
+      "country": "PER",
+      "year": 2011,
+      "value": 36.01
+    },
+    {
+      "country": "PER",
+      "year": 2012,
+      "value": 38.2
+    },
+    {
+      "country": "PER",
+      "year": 2013,
+      "value": 39.2
+    },
+    {
+      "country": "PER",
+      "year": 2014,
+      "value": 40.2446560091704
+    },
+    {
+      "country": "PER",
+      "year": 2015,
+      "value": 40.8526009090468
+    },
+    {
+      "country": "PER",
+      "year": 2016,
+      "value": 45.4617406869459
+    },
+    {
+      "country": "PER",
+      "year": 2017,
+      "value": 50.4504121848143
+    },
+    {
+      "country": "PER",
+      "year": 2018,
+      "value": 55.0543342443197
+    },
+    {
+      "country": "PER",
+      "year": 2019,
+      "value": 59.9505036049006
+    },
+    {
+      "country": "PER",
+      "year": 2020,
+      "value": 65.25179796
+    },
+    {
+      "country": "PER",
+      "year": 2021,
+      "value": 71.10782643
+    },
+    {
+      "country": "PER",
+      "year": 2022,
+      "value": 74.67495213
+    },
+    {
+      "country": "PER",
+      "year": 2023,
+      "value": 79.48484477
+    },
+    {
+      "country": "PER",
+      "year": 2024,
+      "value": 81.95705992
+    },
+    {
+      "country": "PER",
+      "year": 2025,
+      "value": null
+    }
+  ],
+  "folds": [
+    {
+      "country": "COL",
+      "year": 2017,
+      "actual": 62.2598803162841,
+      "baseline": 58.1364935728703,
+      "linear": 60.21330842329184
+    },
+    {
+      "country": "COL",
+      "year": 2018,
+      "actual": 64.1263768204459,
+      "baseline": 62.2598803162841,
+      "linear": 64.12033188839621
+    },
+    {
+      "country": "COL",
+      "year": 2019,
+      "actual": 65.0069007159493,
+      "baseline": 64.1263768204459,
+      "linear": 67.44058846194478
+    },
+    {
+      "country": "COL",
+      "year": 2020,
+      "actual": 69.79533474,
+      "baseline": 65.0069007159493,
+      "linear": 68.34504668323521
+    },
+    {
+      "country": "COL",
+      "year": 2021,
+      "actual": 73.02837449,
+      "baseline": 69.79533474,
+      "linear": 71.6844080532873
+    },
+    {
+      "country": "COL",
+      "year": 2022,
+      "actual": 72.79637855,
+      "baseline": 73.02837449,
+      "linear": 75.00515729663164
+    },
+    {
+      "country": "COL",
+      "year": 2023,
+      "actual": 77.33686322,
+      "baseline": 72.79637855,
+      "linear": 76.55911623322672
+    },
+    {
+      "country": "COL",
+      "year": 2024,
+      "actual": 79.34543299,
+      "baseline": 77.33686322,
+      "linear": 79.89106098862027
+    },
+    {
+      "country": "BRA",
+      "year": 2017,
+      "actual": 67.4712845236305,
+      "baseline": 60.8725400681261,
+      "linear": 64.24420829747493
+    },
+    {
+      "country": "BRA",
+      "year": 2018,
+      "actual": 70.4342825404361,
+      "baseline": 67.4712845236305,
+      "linear": 70.20778781182202
+    },
+    {
+      "country": "BRA",
+      "year": 2019,
+      "actual": 73.9124399133589,
+      "baseline": 70.4342825404361,
+      "linear": 74.60438038252444
+    },
+    {
+      "country": "BRA",
+      "year": 2020,
+      "actual": 81.34269353,
+      "baseline": 73.9124399133589,
+      "linear": 78.4229154051817
+    },
+    {
+      "country": "BRA",
+      "year": 2021,
+      "actual": 80.68989314,
+      "baseline": 81.34269353,
+      "linear": 85.02108680915319
+    },
+    {
+      "country": "BRA",
+      "year": 2022,
+      "actual": 80.52775094,
+      "baseline": 80.68989314,
+      "linear": 85.97380719617597
+    },
+    {
+      "country": "BRA",
+      "year": 2023,
+      "actual": 84.15060238,
+      "baseline": 80.52775094,
+      "linear": 85.47072902048967
+    },
+    {
+      "country": "BRA",
+      "year": 2024,
+      "actual": 84.46347227,
+      "baseline": 84.15060238,
+      "linear": 86.02309068365645
+    },
+    {
+      "country": "MEX",
+      "year": 2017,
+      "actual": 53.0317886110982,
+      "baseline": 59.5404459967255,
+      "linear": 64.97901754803027
+    },
+    {
+      "country": "MEX",
+      "year": 2018,
+      "actual": 56.6595667981289,
+      "baseline": 53.0317886110982,
+      "linear": 61.85929285847986
+    },
+    {
+      "country": "MEX",
+      "year": 2019,
+      "actual": 69.6321092705209,
+      "baseline": 56.6595667981289,
+      "linear": 60.254254135224556
+    },
+    {
+      "country": "MEX",
+      "year": 2020,
+      "actual": 71.49017499,
+      "baseline": 69.6321092705209,
+      "linear": 65.71536674108295
+    },
+    {
+      "country": "MEX",
+      "year": 2021,
+      "actual": 75.62650476,
+      "baseline": 71.49017499,
+      "linear": 74.22075072708621
+    },
+    {
+      "country": "MEX",
+      "year": 2022,
+      "actual": 78.63217894,
+      "baseline": 75.62650476,
+      "linear": 83.29404103285201
+    },
+    {
+      "country": "MEX",
+      "year": 2023,
+      "actual": 81.18318755,
+      "baseline": 78.63217894,
+      "linear": 85.38999288369635
+    },
+    {
+      "country": "MEX",
+      "year": 2024,
+      "actual": 83.12233799,
+      "baseline": 81.18318755,
+      "linear": 84.38607925479164
+    },
+    {
+      "country": "CHL",
+      "year": 2017,
+      "actual": 82.3274869338464,
+      "baseline": 83.5585860244169,
+      "linear": 89.56366522097332
+    },
+    {
+      "country": "CHL",
+      "year": 2018,
+      "actual": 84.90000153,
+      "baseline": 82.3274869338464,
+      "linear": 93.65620088846148
+    },
+    {
+      "country": "CHL",
+      "year": 2019,
+      "actual": 85.01760101,
+      "baseline": 84.90000153,
+      "linear": 93.68850245671862
+    },
+    {
+      "country": "CHL",
+      "year": 2020,
+      "actual": 87.45929718,
+      "baseline": 85.01760101,
+      "linear": 87.92188357697576
+    },
+    {
+      "country": "CHL",
+      "year": 2021,
+      "actual": 90.23280334,
+      "baseline": 87.45929718,
+      "linear": 87.80005545184859
+    },
+    {
+      "country": "CHL",
+      "year": 2022,
+      "actual": 92.31819916,
+      "baseline": 90.23280334,
+      "linear": 91.49841653746144
+    },
+    {
+      "country": "CHL",
+      "year": 2023,
+      "actual": 94.45742345,
+      "baseline": 92.31819916,
+      "linear": 94.00105972100002
+    },
+    {
+      "country": "CHL",
+      "year": 2024,
+      "actual": 95.590243,
+      "baseline": 94.45742345,
+      "linear": 97.01862888599999
+    },
+    {
+      "country": "PER",
+      "year": 2017,
+      "actual": 50.4504121848143,
+      "baseline": 45.4617406869459,
+      "linear": 45.6446242059142
+    },
+    {
+      "country": "PER",
+      "year": 2018,
+      "actual": 55.0543342443197,
+      "baseline": 50.4504121848143,
+      "linear": 51.55725467221671
+    },
+    {
+      "country": "PER",
+      "year": 2019,
+      "actual": 59.9505036049006,
+      "baseline": 55.0543342443197,
+      "linear": 58.17789913067925
+    },
+    {
+      "country": "PER",
+      "year": 2020,
+      "actual": 65.25179796,
+      "baseline": 59.9505036049006,
+      "linear": 64.69043801072988
+    },
+    {
+      "country": "PER",
+      "year": 2021,
+      "actual": 71.10782643,
+      "baseline": 65.25179796,
+      "linear": 69.95781952605445
+    },
+    {
+      "country": "PER",
+      "year": 2022,
+      "actual": 74.67495213,
+      "baseline": 71.10782643,
+      "linear": 75.81666254662244
+    },
+    {
+      "country": "PER",
+      "year": 2023,
+      "actual": 79.48484477,
+      "baseline": 74.67495213,
+      "linear": 80.32745045278206
+    },
+    {
+      "country": "PER",
+      "year": 2024,
+      "actual": 81.95705992,
+      "baseline": 79.48484477,
+      "linear": 84.64153592903975
+    },
+    {
+      "country": "ECU",
+      "year": 2017,
+      "actual": 55.79999924,
+      "baseline": 54.0629247288864,
+      "linear": 58.75666403514383
+    },
+    {
+      "country": "ECU",
+      "year": 2018,
+      "actual": 57.5,
+      "baseline": 55.79999924,
+      "linear": 60.788860671235625
+    },
+    {
+      "country": "ECU",
+      "year": 2019,
+      "actual": 59.2,
+      "baseline": 57.5,
+      "linear": 61.58238492020679
+    },
+    {
+      "country": "ECU",
+      "year": 2020,
+      "actual": 70.7,
+      "baseline": 59.2,
+      "linear": 62.287533859404604
+    },
+    {
+      "country": "ECU",
+      "year": 2021,
+      "actual": 69.1147995,
+      "baseline": 70.7,
+      "linear": 70.45483018444544
+    },
+    {
+      "country": "ECU",
+      "year": 2022,
+      "actual": 69.71811356,
+      "baseline": 69.1147995,
+      "linear": 74.411839904
+    },
+    {
+      "country": "ECU",
+      "year": 2023,
+      "actual": 72.6943146,
+      "baseline": 69.71811356,
+      "linear": 75.551890598
+    },
+    {
+      "country": "ECU",
+      "year": 2024,
+      "actual": 77.17273115,
+      "baseline": 72.6943146,
+      "linear": 76.08746836
+    },
+    {
+      "country": "ARG",
+      "year": 2017,
+      "actual": 74.2949068657957,
+      "baseline": 70.9689808206024,
+      "linear": 75.42671625188802
+    },
+    {
+      "country": "ARG",
+      "year": 2018,
+      "actual": 77.7,
+      "baseline": 74.2949068657957,
+      "linear": 78.0990284177002
+    },
+    {
+      "country": "ARG",
+      "year": 2019,
+      "actual": 79.9469520347551,
+      "baseline": 77.7,
+      "linear": 80.81694440613711
+    },
+    {
+      "country": "ARG",
+      "year": 2020,
+      "actual": 85.51438646,
+      "baseline": 79.9469520347551,
+      "linear": 83.35241927537811
+    },
+    {
+      "country": "ARG",
+      "year": 2021,
+      "actual": 87.15070683,
+      "baseline": 85.51438646,
+      "linear": 88.10790217055703
+    },
+    {
+      "country": "ARG",
+      "year": 2022,
+      "actual": 88.37535691,
+      "baseline": 87.15070683,
+      "linear": 90.97918635463274
+    },
+    {
+      "country": "ARG",
+      "year": 2023,
+      "actual": 89.22897166,
+      "baseline": 88.37535691,
+      "linear": 92.30382103152449
+    },
+    {
+      "country": "ARG",
+      "year": 2024,
+      "actual": 89.66715228,
+      "baseline": 89.22897166,
+      "linear": 92.47077768909796
+    },
+    {
+      "country": "CRI",
+      "year": 2017,
+      "actual": 71.5816646195022,
+      "baseline": 65.8804491942718,
+      "linear": 69.5898344240015
+    },
+    {
+      "country": "CRI",
+      "year": 2018,
+      "actual": 73.4797284369906,
+      "baseline": 71.5816646195022,
+      "linear": 78.47414632017129
+    },
+    {
+      "country": "CRI",
+      "year": 2019,
+      "actual": 81.2025964435269,
+      "baseline": 73.4797284369906,
+      "linear": 80.57440988448114
+    },
+    {
+      "country": "CRI",
+      "year": 2020,
+      "actual": 80.53018608,
+      "baseline": 81.2025964435269,
+      "linear": 85.52504932292284
+    },
+    {
+      "country": "CRI",
+      "year": 2021,
+      "actual": 82.74901607,
+      "baseline": 80.53018608,
+      "linear": 86.21104663350262
+    },
+    {
+      "country": "CRI",
+      "year": 2022,
+      "actual": 82.59801121,
+      "baseline": 82.74901607,
+      "linear": 86.72418649320542
+    },
+    {
+      "country": "CRI",
+      "year": 2023,
+      "actual": 85.39514799,
+      "baseline": 82.59801121,
+      "linear": 86.04680319985107
+    },
+    {
+      "country": "CRI",
+      "year": 2024,
+      "actual": 87.17019653,
+      "baseline": 85.39514799,
+      "linear": 85.63087002558925
+    }
+  ],
+  "metrics": {
+    "n": 64,
+    "baseline_mae": 3.1624544765094393,
+    "baseline_rmse": 4.014658560611061,
+    "linear_mae": 2.882801714737997,
+    "linear_rmse": 3.8235428402737086
+  }
+}
