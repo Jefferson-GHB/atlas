@@ -12,7 +12,7 @@ La lección útil es esa: un método que gana en promedio puede ser la peor opci
 
 ![Explorador que compara el uso de internet en Colombia y Chile entre 2000 y 2024](docs/img/explorador.png)
 
-Permite comparar países, cambiar el año de corte y revisar cada predicción una por una.
+**[Abrir el explorador](https://jefferson-ghb.github.io/atlas/)** para comparar países, cambiar el año de corte y revisar cada predicción una por una. También corre en local:
 
 ```bash
 python web/construir.py
