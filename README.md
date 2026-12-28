@@ -4,7 +4,7 @@
 
 ![Error de pronóstico por país: la tendencia de cinco años gana con claridad en Perú y Colombia, y pierde en Chile y México](docs/img/resultado.svg)
 
-En conjunto sí, pero por poco: el error medio baja de 3,2 a 2,9 puntos porcentuales. En Colombia se reduce a la mitad. En Chile se duplica, porque su adopción saltó en 2015 y luego se frenó: la recta siguió subiendo y la realidad no.
+En conjunto sí, pero por poco: el error medio baja de 3,2 a 2,9 puntos porcentuales. En Colombia se reduce a la mitad. En Chile se duplica, porque su serie saltó en 2015 y luego se frenó: la recta siguió subiendo y la realidad no.
 
 La lección útil es esa: un método que gana en promedio puede ser la peor opción para un país concreto.
 
